@@ -1,4 +1,5 @@
-# MyLists Browser
+# MyLists Browser  <img src="images\mylist-icon-x48.png" alt="MyList Icon" align="left" style="height:1.25em;margin-right:0.25em">
+
 Here, you find software tools to browse, view, and manage MyLists.
 
 A MyList is a hierarchical list of objects defined by multiple types.

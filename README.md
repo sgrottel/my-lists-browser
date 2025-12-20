@@ -6,13 +6,31 @@ A MyList file is a structured file format, JSON or YAML, following a specific co
 
 See the [MyList Format Description](./my-list.md) for more details.
 
+
 ## Tools
 
 🚧 TODO
 
+
 ## Reporting Issues & Contributing
 
-🚧 TODO
+Contributions of any kind are welcome to this project!
+
+If you uncovered an issue, a bug, a security concern, a vulnerability, etc., please browse the [list of issues on GitHub](https://github.com/sgrottel/my-lists-browser/issues) to see if it already has been reported.
+Feel free to open a new issue item, if you believe you found a new one.
+Please, add much information to understand and potentially reproduce the issue.
+
+This project is limited to aspects of the MyLists format, validation, and simple viewing applications.
+If a contributions were to far off of this focus, I might redirect contributions away from this repository into separate project repositories.
+
+Feel free to fork the repository, make your change, and then create a pull request.
+There is no official style guide.
+Just try to stick to what you see.
+
+If you are unsure, feel free to create issue tickets with your questions.
+Please note, the issue tickets are meant to evolve and fix the library, not as a general communication channel.
+If you want to ask me something, feel free to reach out to me via e-mail.
+
 
 ## License
 

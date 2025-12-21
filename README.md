@@ -1,4 +1,4 @@
-# MyLists Browser  <img src="images\mylist-icon-x48.png" alt="MyList Icon" align="left" style="height:1.25em;margin-right:0.25em">
+# MyLists Browser  <img src="images/mylist-icon-x48.png" alt="MyList Icon" align="left" style="height:1.25em;margin-right:0.25em">
 
 Here, you find software tools to browse, view, and manage MyLists.
 
@@ -9,6 +9,10 @@ See the [MyList Format Description](./my-list.md) for more details.
 
 
 ## Tools
+
+### Validator
+
+The [validator](validator/README.md) is a Powershell script to load JSON and YAML files and check whether they are valid [MyList](./my-list.md) data structures.
 
 🚧 TODO
 

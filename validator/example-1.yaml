@@ -1,0 +1,38 @@
+- _meta:
+    title: Some Stuff by Tolkien
+    primary: title
+- title: The Hobbit
+  date: 1937
+  wikipedia: https://en.wikipedia.org/wiki/The_Hobbit
+  genre:
+  - High fantasy
+  - Chidren's fantasy
+- title: Farmer Giles of Ham
+  date: 1949
+  desc: "comic medieval fable written by J. R. R. Tolkien in 1937 and published in 1949"
+- title: The Lord of the Rings
+  genre:
+  - High fantasy
+  - Adventure
+  box:
+  - title: The Fellowship of the Ring
+    date: 1954
+    box:
+    - title: "Book I: The Ring Sets Out"
+    - title: "Book II: The Ring Goes South"
+  - title: The Two Towers
+    date: "1954"
+    box:
+    - title: "Book III: The Treason of Isengard"
+    - title: "Book IV: The Ring Goes East"
+  - title: The Return of the King
+    date: 1955
+    box:
+    - title: "Book V: The War of the Ring"
+    - title: "Book VI: The End of the Third Age"
+- title: Tree and Leaf
+  date: 1964
+  genre: Essay
+  desc: "... anthology of works by ..."
+- title: Smith of Wootton Major
+  date: 1967

@@ -69,8 +69,8 @@ Other fields within the `_meta` object are not restricted to only scalar values 
 
 ```yaml
 - _meta:
-  - title: Some Stuff by Tolkien
-  - primary: title
+    title: Some Stuff by Tolkien
+    primary: title
 - title: The Hobbit
   date: 1937
   wikipedia: https://en.wikipedia.org/wiki/The_Hobbit

@@ -1,8 +1,8 @@
 root-is: an object
 content:
 - _meta:
-  - title: Some Stuff by Tolkien
-  - primary: title
+    title: Some Stuff by Tolkien
+    primary: title
 - title: The Hobbit
   date: 1937
   wikipedia: https://en.wikipedia.org/wiki/The_Hobbit

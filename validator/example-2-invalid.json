@@ -1,33 +1,27 @@
 [
   {
-    "_meta": [
-      {
-        "title": "Some Stuff by Tolkien"
-      },
-      {
-        "primary": "title"
-      }
-    ]
+    "_meta": {
+      "primary": "title",
+      "title": "Some Stuff by Tolkien"
+    }
   },
   {
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Hobbit",
     "genre": [
       "High fantasy",
       "Chidren's fantasy"
     ],
     "date": 1937,
-    "title": "The Hobbit",
-    "wikipedia": "https://en.wikipedia.org/wiki/The_Hobbit"
+    "title": "The Hobbit"
   },
   {
+    "desc": "comic medieval fable written by J. R. R. Tolkien in 1937 and published in 1949",
     "date": 1949,
-    "title": "Farmer Giles of Ham",
-    "desc": "comic medieval fable written by J. R. R. Tolkien in 1937 and published in 1949"
+    "title": "Farmer Giles of Ham"
   },
   {
     "not_a_box": [
       {
-        "date": 1954,
-        "title": "The Fellowship of the Ring",
         "box": [
           {
             "title": "Book I: The Ring Sets Out"
@@ -35,11 +29,11 @@
           {
             "title": "Book II: The Ring Goes South"
           }
-        ]
+        ],
+        "date": 1954,
+        "title": "The Fellowship of the Ring"
       },
       {
-        "date": "1954",
-        "title": "The Two Towers",
         "box": [
           {
             "title": "Book III: The Treason of Isengard"
@@ -47,11 +41,11 @@
           {
             "title": "Book IV: The Ring Goes East"
           }
-        ]
+        ],
+        "date": "1954",
+        "title": "The Two Towers"
       },
       {
-        "date": 1955,
-        "title": "The Return of the King",
         "box": [
           {
             "title": "Book V: The War of the Ring"
@@ -59,7 +53,9 @@
           {
             "title": "Book VI: The End of the Third Age"
           }
-        ]
+        ],
+        "date": 1955,
+        "title": "The Return of the King"
       }
     ],
     "title": "The Lord of the Rings",
@@ -69,13 +65,13 @@
     ]
   },
   {
-    "date": 1964,
-    "title": "Tree and Leaf",
     "desc": "... anthology of works by ...",
-    "genre": "Essay"
+    "genre": "Essay",
+    "date": 1964,
+    "title": "Tree and Leaf"
   },
   {
-    "date": 1967,
-    "title": "Smith of Wootton Major"
+    "title": "Smith of Wootton Major",
+    "date": 1967
   }
 ]

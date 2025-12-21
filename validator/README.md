@@ -36,5 +36,3 @@ Add-Type -Path ".\Newtonsoft.Json.dll"
 ```powershell
 Add-Type -Path ".\YamlDotNet.dll"
 ```
-
-🚧 TODO

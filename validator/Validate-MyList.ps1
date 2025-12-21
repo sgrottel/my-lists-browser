@@ -22,7 +22,11 @@ param(
     [ValidateSet("Auto", "JSON", "YAML")]
     [string]$InputFormat = "Auto"
 )
+Write-Host "Validating $($Path)"
 
+
+# Auto-detect input format heuristic
+############################################################
 if ($InputFormat -eq "Auto")
 {
     switch ([IO.Path]::GetExtension($Path).ToLower())
@@ -46,13 +50,17 @@ if ($InputFormat -eq "Auto")
     }
 }
 
+
+# Parse file and load unified meta data structure
+############################################################
 if ($InputFormat -eq "JSON")
 {
     try
     {
         Write-Verbose "Loading JSON"
 
-        $reader = New-Object Newtonsoft.Json.JsonTextReader (New-Object System.IO.StreamReader $Path)
+        $stream = New-Object System.IO.StreamReader $Path
+        $reader = New-Object Newtonsoft.Json.JsonTextReader $stream
         $reader.SupportMultipleContent = $false
         $reader.Read() | Out-Null
 
@@ -125,6 +133,11 @@ if ($InputFormat -eq "JSON")
     {
         throw "JSON parsing failed: $($_.Exception.Message)"
     }
+    finally
+    {
+        if ($reader) { $reader.Close() }
+        if ($stream) { $stream.Close() }
+    }
 }
 elseif ($InputFormat -eq "YAML")
 {
@@ -132,9 +145,9 @@ elseif ($InputFormat -eq "YAML")
     {
         Write-Verbose "Loading YAML"
         $yamlText = Get-Content -LiteralPath $Path -Raw
-        $yamlTextReader = New-Object System.IO.StringReader $yamlText
+        $reader = New-Object System.IO.StringReader $yamlText
         $yaml = New-Object YamlDotNet.RepresentationModel.YamlStream
-        $yaml.Load($yamlTextReader)
+        $yaml.Load($reader)
 
         $root = $yaml.Documents[0].RootNode
 
@@ -193,11 +206,166 @@ elseif ($InputFormat -eq "YAML")
     {
         throw "YAML parsing failed: $($_.Exception.Message)"
     }
+    finally
+    {
+        if ($reader) { $reader.Dispose() }
+    }
 }
 else
 {
-    Write-Error "Invalid input format specified"
-    exit
+    throw "Invalid input format specified"
 }
 
-$data | ConvertTo-Yaml
+
+# Validation
+############################################################
+
+# root object is array
+if ($data -isnot [PSCustomObject])
+{
+    throw "Data root object of unexpected type"
+}
+if (-not $data)
+{
+    throw "Data root object not set"
+}
+if ($data.Type -ne "Array")
+{
+    throw "Data root object must be an array (Line: $($data.Line))"
+}
+
+function Test-ValidateMeta
+{
+    param(
+        [PSCustomObject]$obj
+    )
+    Write-Verbose "Validating Meta (Line: $($obj.Line))"
+
+    $hasTitle = $false
+    $hasDescription = $false
+    $hasPrimary = $false
+    foreach ($c in $obj.Children)
+    {
+        if ($c.Key -eq "title")
+        {
+            if ($hasTitle)
+            {
+                throw "Second '_meta.title' encountered (Line: $($c.Line))"
+            }
+            else
+            {
+                if ($c.Type -ne "Scalar")
+                {
+                    throw "'_meta.title' must be a scalar value"
+                }
+                $hasTitle = $true
+            }
+        }
+        if ($c.Key -eq "description")
+        {
+            if ($hasDescription)
+            {
+                throw "Second '_meta.description' encountered (Line: $($c.Line))"
+            }
+            else
+            {
+                if ($c.Type -ne "Scalar")
+                {
+                    throw "'_meta.description' must be a scalar value"
+                }
+                $hasDescription = $true
+            }
+        }
+        if ($c.Key -eq "primary")
+        {
+            if ($hasPrimary)
+            {
+                throw "Second '_meta.primary' encountered (Line: $($c.Line))"
+            }
+            else
+            {
+                if ($c.Type -ne "Scalar")
+                {
+                    throw "'_meta.primary' must be a scalar value"
+                }
+                $hasPrimary = $true
+            }
+        }
+    }
+}
+
+function Test-ValidateItem
+{
+    param(
+        [PSCustomObject]$obj
+    )
+    Write-Verbose "Validating Item (Line: $($obj.Line))"
+
+    if ($obj.Type -ne "Map")
+    {
+        throw "Object 'item' expected (Line: $($obj.Line))"
+    }
+
+    foreach ($c in $obj.Children)
+    {
+        if ($c.Key -eq "box")
+        {
+            if ($c.Type -ne "Array")
+            {
+                throw "Field 'box' of 'item' must be of type 'Array'. Got: $($c.Type) (Line: $($c.Line))"
+            }
+            foreach ($cc in $c.Children)
+            {
+                Test-ValidateItem $cc
+            }
+        }
+        else
+        {
+            if ($c.Type -eq "Array")
+            {
+                foreach ($cc in $c.Children)
+                {
+                    if ($cc.Type -ne "Scalar")
+                    {
+                        throw "Field of 'item' must be of type 'Scalar' or 'Array of Scalar'. Got: 'Array of $($cc.Type)' (Line: $($c.Line))"
+                    }
+                }
+            }
+            elseif ($c.Type -ne "Scalar")
+            {
+                throw "Field of 'item' must be of type 'Scalar' or 'Array of Scalar'. Got: $($c.Type) (Line: $($c.Line))"
+            }
+        }
+    }
+}
+
+$hasMeta = $false
+foreach ($c in $data.Children)
+{
+    if ($c.Type -ne "Map")
+    {
+        throw "Object expected (Line: $($c.Line))"
+    }
+
+    if ($c.Children.Length -eq 1 -and $c.Children[0].Type -eq "Map" -and $c.Children[0].Key -eq "_meta")
+    {
+        if ($hasMeta)
+        {
+            throw "Second '_meta' object encountered (Line: $($c.Line))"
+        }
+        else
+        {
+            Test-ValidateMeta $c.Children[0]
+            $hasMeta = $true
+        }
+    }
+    else
+    {
+        Test-ValidateItem $c
+    }
+}
+
+
+# Done.
+############################################################
+Write-Host "Valid" -ForegroundColor Green -BackgroundColor Black

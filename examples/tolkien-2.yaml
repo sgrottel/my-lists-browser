@@ -1,0 +1,431 @@
+- _meta:
+    title: J. R. R. Tolkien - partial, full bibliography, aka incomplete crawl
+    primary: title
+
+# Major standalone books and editions (fiction, academic, poetry, reference)
+
+- title: "A Middle English Vocabulary"
+  date: 1922
+  genre:
+  - "Academic"
+  - "Philology"
+
+- title: "Sir Gawain and the Green Knight"
+  date: 1925
+  genre:
+  - "Translation"
+  - "Academic Edition"
+
+- title: "The Hobbit, or There and Back Again"
+  date: 1937
+  genre:
+  - "Fiction"
+  - "Middle-earth"
+
+- title: "Farmer Giles of Ham"
+  date: 1949
+  genre:
+  - "Fiction"
+  - "Fantasy (Non-Middle-earth)"
+
+- title: "The Fellowship of the Ring"
+  date: 1954
+  genre:
+  - "Fiction"
+  - "Middle-earth"
+
+- title: "The Two Towers"
+  date: 1954
+  genre:
+  - "Fiction"
+  - "Middle-earth"
+
+- title: "The Return of the King"
+  date: 1955
+  genre:
+  - "Fiction"
+  - "Middle-earth"
+
+- title: "The Homecoming of Beorhtnoth Beorhthelm's Son"
+  date: 1953
+  genre:
+  - "Verse Drama"
+  - "Academic Commentary"
+
+- title: "The Adventures of Tom Bombadil and Other Verses from the Red Book"
+  date: 1962
+  genre:
+  - "Poetry"
+  - "Middle-earth"
+
+- title: "Ancrene Wisse: The English Text of the Ancrene Riwle"
+  date: 1962
+  genre:
+  - "Academic"
+  - "Edition of Medieval Text"
+
+- title: "Tree and Leaf"
+  date: 1964
+  genre:
+  - "Essay and Short Fiction"
+
+- title: "Smith of Wootton Major"
+  date: 1967
+  genre:
+  - "Fiction"
+  - "Fantasy (Non-Middle-earth)"
+
+- title: "The Road Goes Ever On: A Song Cycle"
+  date: 1967
+  genre:
+  - "Poetry"
+  - "Music Collaboration"
+
+# Major posthumous Middle-earth and related books
+
+- title: "The Silmarillion"
+  date: 1977
+  genre:
+  - "Fiction"
+  - "Middle-earth (Posthumous)"
+
+- title: "Unfinished Tales of Númenor and Middle-earth"
+  date: 1980
+  genre:
+  - "Fiction"
+  - "Middle-earth (Posthumous)"
+
+- title: "The Book of Lost Tales Part One"
+  date: 1983
+  genre:
+  - "Fiction"
+  - "Middle-earth History (Posthumous)"
+
+- title: "The Book of Lost Tales Part Two"
+  date: 1984
+  genre:
+  - "Fiction"
+  - "Middle-earth History (Posthumous)"
+
+- title: "The Lays of Beleriand"
+  date: 1985
+  genre:
+  - "Poetry"
+  - "Middle-earth (Posthumous)"
+
+- title: "The Shaping of Middle-earth"
+  date: 1986
+  genre:
+  - "Fiction and Essays"
+  - "Middle-earth History (Posthumous)"
+
+- title: "The Lost Road and Other Writings"
+  date: 1987
+  genre:
+  - "Fiction and Essays"
+  - "Middle-earth History (Posthumous)"
+
+- title: "The Return of the Shadow"
+  date: 1988
+  genre:
+  - "Fiction and Commentary"
+  - "Middle-earth (Posthumous)"
+
+- title: "The Treason of Isengard"
+  date: 1989
+  genre:
+  - "Fiction and Commentary"
+  - "Middle-earth (Posthumous)"
+
+- title: "The War of the Ring"
+  date: 1990
+  genre:
+  - "Fiction and Commentary"
+  - "Middle-earth (Posthumous)"
+
+- title: "Sauron Defeated"
+  date: 1992
+  genre:
+  - "Fiction and Commentary"
+  - "Middle-earth (Posthumous)"
+
+- title: "Morgoth's Ring"
+  date: 1993
+  genre:
+  - "Fiction and Essays"
+  - "Middle-earth (Posthumous)"
+
+- title: "The War of the Jewels"
+  date: 1994
+  genre:
+  - "Fiction and Essays"
+  - "Middle-earth (Posthumous)"
+
+- title: "The Peoples of Middle-earth"
+  date: 1996
+  genre:
+  - "Fiction and Essays"
+  - "Middle-earth (Posthumous)"
+
+- title: "The Children of Húrin"
+  date: 2007
+  genre:
+  - "Fiction"
+  - "Middle-earth (Posthumous)"
+
+- title: "Beren and Lúthien"
+  date: 2017
+  genre:
+  - "Fiction"
+  - "Middle-earth (Posthumous)"
+
+- title: "The Fall of Gondolin"
+  date: 2018
+  genre:
+  - "Fiction"
+  - "Middle-earth (Posthumous)"
+
+- title: "The Nature of Middle-earth"
+  date: 2021
+  genre:
+  - "Essays"
+  - "Middle-earth (Posthumous)"
+
+- title: "The Fall of Númenor"
+  date: 2022
+  genre:
+  - "Fiction"
+  - "Middle-earth (Posthumous)"
+
+# Posthumous poetry and reference volumes
+
+- title: "Bilbo's Last Song (at the Grey Havens)"
+  date: 1974
+  genre:
+  - "Poetry"
+  - "Middle-earth (Posthumous)"
+
+- title: "Guide to the Names in The Lord of the Rings"
+  date: 1975
+  genre:
+  - "Reference"
+  - "Onomastics (Posthumous)"
+
+- title: "Nomenclature of The Lord of the Rings"
+  date: 2005
+  genre:
+  - "Reference"
+  - "Onomastics (Posthumous)"
+
+- title: "The Collected Poems of J. R. R. Tolkien"
+  date: 2024
+  genre:
+  - "Poetry Collection (Posthumous)"
+
+# Other significant edited or scholarly-related volumes with Tolkien's text
+
+- title: "The History of The Hobbit"
+  date: 2007
+  genre:
+  - "Commentary and Text Fragments"
+  - "Middle-earth (Posthumous)"
+
+# Articles, essays, and shorter academic works (selection)
+
+- title: "Henry Bradley, 3 Dec. 1845-23 May 1923"
+  date: 1923
+  genre:
+  - "Academic"
+  - "Obituary"
+
+- title: "Some Contributions to Middle English Lexicography"
+  date: 1925
+  genre:
+  - "Academic"
+  - "Philology"
+
+- title: "The Devil's Coach-Horses"
+  date: 1925
+  genre:
+  - "Academic"
+  - "Philology"
+
+- title: "Philology (Year's Work in English Studies 1923)"
+  date: 1924
+  genre:
+  - "Academic"
+  - "Review Essay"
+
+- title: "Philology (Year's Work in English Studies 1924)"
+  date: 1926
+  genre:
+  - "Academic"
+  - "Review Essay"
+
+# Juvenilia, reports, and early miscellaneous writings (selection)
+
+- title: "Debating Society Report (King Edward's School Chronicle, Vol. 25, No. 183)"
+  date: 1910
+  genre:
+  - "Report"
+  - "Juvenilia"
+
+- title: "Debating Society Report (King Edward's School Chronicle, Vol. 25, No. 184)"
+  date: 1910
+  genre:
+  - "Report"
+  - "Juvenilia"
+
+- title: "Debating Society Report (King Edward's School Chronicle, Vol. 26, No. 185)"
+  date: 1911
+  genre:
+  - "Report"
+  - "Juvenilia"
+
+- title: "The Battle of the Eastern Field"
+  date: 1911
+  genre:
+  - "Poetry"
+  - "School Magazine"
+
+- title: "Acta Senatus"
+  date: 1911
+  genre:
+  - "Prose"
+  - "School Magazine"
+
+- title: "Editorial (King Edward's School Chronicle, Vol. 26, No. 187)"
+  date: 1911
+  genre:
+  - "Editorial"
+  - "School Magazine"
+
+- title: "Debating Society Report (King Edward's School Chronicle, Vol. 26, No. 187)"
+  date: 1911
+  genre:
+  - "Report"
+  - "School Magazine"
+
+- title: "Editorial (King Edward's School Chronicle, Vol. 26, No. 188)"
+  date: 1911
+  genre:
+  - "Editorial"
+  - "School Magazine"
+
+- title: "Oxford Letter (King Edward's School Chronicle, Vol. 28, No. 202)"
+  date: 1913
+  genre:
+  - "Letter"
+  - "School Magazine"
+
+- title: "Preface to A Spring Harvest"
+  date: 1918
+  genre:
+  - "Preface"
+  - "Literary"
+
+# Individual poems and poem groups in periodicals and anthologies (selection)
+
+- title: "Goblin Feet"
+  date: 1915
+  genre:
+  - "Poetry"
+  - "Periodical"
+
+- title: "Goblin Feet (Oxford Poetry 1915)"
+  date: 1915
+  genre:
+  - "Poetry"
+  - "Anthology"
+
+- title: "Goblin Feet (Oxford Poetry 1914-1916)"
+  date: 1917
+  genre:
+  - "Poetry"
+  - "Anthology"
+
+- title: "Goblin Feet (The Book of Fairy Poetry)"
+  date: 1920
+  genre:
+  - "Poetry"
+  - "Anthology"
+
+- title: "The Happy Mariners"
+  date: 1920
+  genre:
+  - "Poetry"
+  - "Magazine"
+
+- title: "The Clerke's Compleinte"
+  date: 1922
+  genre:
+  - "Poetry"
+  - "Magazine"
+
+- title: "Tha Éadigan Sælidan"
+  date: 1923
+  genre:
+  - "Poetry"
+  - "Anthology"
+
+- title: "Why the Man in the Moon Came Down Too Soon"
+  date: 1923
+  genre:
+  - "Poetry"
+  - "Anthology"
+
+- title: "Enigmata Saxonica Nuper Inventa Duo"
+  date: 1923
+  genre:
+  - "Poetry"
+  - "Anthology"
+
+- title: "Iúmonna Gold Galdre Bewunden"
+  date: 1923
+  genre:
+  - "Poetry"
+  - "Magazine"
+
+- title: "The City of the Gods"
+  date: 1923
+  genre:
+  - "Poetry"
+  - "Magazine"
+
+- title: "Holy Maidenhood"
+  date: 1923
+  genre:
+  - "Poetry"
+  - "Periodical"
+
+- title: "Poems in Yorkshire Poetry"
+  date: 1923
+  genre:
+  - "Poetry"
+  - "Anthology"
+
+# Miscellaneous contributions and artwork (selection)
+
+- title: "Cover Artwork for Exeter College Smoker (1912)"
+  date: 1912
+  genre:
+  - "Artwork"
+  - "Ephemera"
+
+- title: "Cover Artwork for Exeter College Smoker (1913)"
+  date: 1913
+  genre:
+  - "Artwork"
+  - "Ephemera"
+
+- title: "Rules of the Exeter College Essay Club"
+  date: 1914
+  genre:
+  - "Rules"
+  - "Ephemera"
+
+- title: "Ye Chequers Clubbe Binge (cover artwork)"
+  date: 1914
+  genre:
+  - "Artwork"
+  - "Ephemera"

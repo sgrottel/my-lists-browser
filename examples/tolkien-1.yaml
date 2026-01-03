@@ -1,0 +1,240 @@
+- _meta:
+    title: J. R. R. Tolkien - curated bibliography
+    primary: title
+
+# Major academic and philological works (lifetime)
+
+- title: "A Middle English Vocabulary"
+  date: 1922
+  genre:
+  - "Academic"
+  - "Philology"
+
+- title: "Sir Gawain and the Green Knight"
+  date: 1925
+  genre:
+  - "Translation"
+  - "Academic Edition"
+
+- title: "Beowulf: The Monsters and the Critics"
+  date: 1936
+  genre:
+  - "Academic"
+  - "Literary Criticism"
+
+- title: "Ancrene Wisse: The English Text of the Ancrene Riwle"
+  date: 1962
+  genre:
+  - "Academic"
+  - "Edition of Medieval Text"
+
+- title: "Tree and Leaf"
+  date: 1964
+  genre:
+  - "Academic"
+  - "Literary Essay and Short Fiction"
+
+- title: "The Homecoming of Beorhtnoth Beorhthelm's Son"
+  date: 1953
+  genre:
+  - "Academic"
+  - "Verse Drama and Criticism"
+
+# Major fiction (Middle-earth, lifetime)
+
+- title: "The Hobbit, or There and Back Again"
+  date: 1937
+  genre:
+  - "Fiction"
+  - "Middle-earth"
+
+- title: The Lord of the Rings
+  genre:
+  - High fantasy
+  - Adventure
+  - Fiction
+  - Middle-earth
+  box:
+
+  - title: The Fellowship of the Ring
+    date: 1954
+    box:
+    - title: "Book I: The Ring Sets Out"
+    - title: "Book II: The Ring Goes South"
+
+  - title: The Two Towers
+    date: "1954"
+    box:
+    - title: "Book III: The Treason of Isengard"
+    - title: "Book IV: The Ring Goes East"
+
+  - title: The Return of the King
+    date: 1955
+    box:
+    - title: "Book V: The War of the Ring"
+    - title: "Book VI: The End of the Third Age"
+
+# Major fiction (non-Middle-earth, lifetime)
+
+- title: "Farmer Giles of Ham"
+  date: 1949
+  genre:
+  - "Fiction"
+  - "Fantasy (Non-Middle-earth)"
+
+- title: "Smith of Wootton Major"
+  date: 1967
+  genre:
+  - "Fiction"
+  - "Fantasy (Non-Middle-earth)"
+
+# Poetry books (lifetime)
+
+- title: "The Adventures of Tom Bombadil and Other Verses from the Red Book"
+  date: 1962
+  genre:
+  - "Poetry"
+  - "Middle-earth"
+
+- title: "The Road Goes Ever On: A Song Cycle"
+  date: 1967
+  genre:
+  - "Poetry"
+  - "Music Collaboration"
+
+# Major posthumous Middle-earth works (narrative)
+
+- title: "The Silmarillion"
+  date: 1977
+  genre:
+  - "Fiction"
+  - "Middle-earth (Posthumous)"
+
+- title: "Unfinished Tales of Númenor and Middle-earth"
+  date: 1980
+  genre:
+  - "Fiction"
+  - "Middle-earth (Posthumous)"
+
+- title: "The Children of Húrin"
+  date: 2007
+  genre:
+  - "Fiction"
+  - "Middle-earth (Posthumous)"
+
+- title: "Beren and Lúthien"
+  date: 2017
+  genre:
+  - "Fiction"
+  - "Middle-earth (Posthumous)"
+
+- title: "The Fall of Gondolin"
+  date: 2018
+  genre:
+  - "Fiction"
+  - "Middle-earth (Posthumous)"
+
+- title: "The Nature of Middle-earth"
+  date: 2021
+  genre:
+  - "Fiction and Essays"
+  - "Middle-earth (Posthumous)"
+
+- title: "The Fall of Númenor"
+  date: 2022
+  genre:
+  - "Fiction"
+  - "Middle-earth (Posthumous)"
+
+# The History of Middle-earth (posthumous edited series)
+
+- title: "The Book of Lost Tales Part One"
+  date: 1983
+  genre:
+  - "Fiction"
+  - "Middle-earth History (Posthumous)"
+
+- title: "The Book of Lost Tales Part Two"
+  date: 1984
+  genre:
+  - "Fiction"
+  - "Middle-earth History (Posthumous)"
+
+- title: "The Lays of Beleriand"
+  date: 1985
+  genre:
+  - "Poetry"
+  - "Middle-earth (Posthumous)"
+
+- title: "The Shaping of Middle-earth"
+  date: 1986
+  genre:
+  - "Fiction and Essays"
+  - "Middle-earth History (Posthumous)"
+
+- title: "The Lost Road and Other Writings"
+  date: 1987
+  genre:
+  - "Fiction and Essays"
+  - "Middle-earth History (Posthumous)"
+
+- title: "The Return of the Shadow (The History of The Lord of the Rings, Volume 1)"
+  date: 1988
+  genre:
+  - "Fiction and Commentary"
+  - "Middle-earth (Posthumous)"
+
+- title: "The Treason of Isengard (The History of The Lord of the Rings, Volume 2)"
+  date: 1989
+  genre:
+  - "Fiction and Commentary"
+  - "Middle-earth (Posthumous)"
+
+- title: "The War of the Ring (The History of The Lord of the Rings, Volume 3)"
+  date: 1990
+  genre:
+  - "Fiction and Commentary"
+  - "Middle-earth (Posthumous)"
+
+- title: "Sauron Defeated (The History of The Lord of the Rings, Volume 4)"
+  date: 1992
+  genre:
+  - "Fiction and Commentary"
+  - "Middle-earth (Posthumous)"
+
+- title: "Morgoth's Ring (The Later Silmarillion, Volume 1)"
+  date: 1993
+  genre:
+  - "Fiction and Essays"
+  - "Middle-earth (Posthumous)"
+
+- title: "The War of the Jewels (The Later Silmarillion, Volume 2)"
+  date: 1994
+  genre:
+  - "Fiction and Essays"
+  - "Middle-earth (Posthumous)"
+
+- title: "The Peoples of Middle-earth"
+  date: 1996
+  genre:
+  - "Fiction and Essays"
+  - "Middle-earth (Posthumous)"
+
+# Other posthumous poetry and reference
+
+- title: "Bilbo's Last Song (at the Grey Havens)"
+  date: 1974
+  genre:
+  - "Poetry"
+  - "Middle-earth (Posthumous)"
+
+- title: "Guide to the Names in The Lord of the Rings (Nomenclature of The Lord of the Rings)"
+  date: 1975
+  genre:
+  - "Reference"
+  - "Onomastics (Posthumous)"
+
+- title: "The Collected Poems of J. R. R. Tolkien"
+  date: 2024
+  genre:
+  - "Poetry Collection (Posthumous)"
